@@ -1,0 +1,147 @@
+{
+  "IcoMoonType": "selection",
+  "icons": [
+    {
+      "icon": {
+        "paths": [
+          "M128 932.573h768v-39.981c0-220.333-171.994-398.874-384.045-398.874s-383.955 178.541-383.955 398.874v39.981z",
+          "M347.427 256.003c0 90.867 73.632 164.57 164.525 164.57s164.621-73.702 164.621-164.57c0-90.867-73.728-164.572-164.621-164.572s-164.525 73.705-164.525 164.572z"
+        ],
+        "attrs": [],
+        "isMulticolor": false,
+        "isMulticolor2": false,
+        "grid": 0,
+        "tags": [
+          "profile_icon"
+        ],
+        "colorPermutations": {}
+      },
+      "attrs": [],
+      "properties": {
+        "order": 5,
+        "id": 3,
+        "name": "profile_icon",
+        "prevSize": 32,
+        "code": 59648
+      },
+      "setIdx": 0,
+      "setId": 0,
+      "iconIdx": 0
+    },
+    {
+      "icon": {
+        "paths": [
+          "M932.335 248.638c-20.518-35.696-50.569-66.52-89.259-88.532-114.624-65.336-263.091-27.749-331.025 83.661-68.011-111.41-216.479-148.997-331.182-83.661-38.611 22.012-68.741 52.836-89.258 88.532-54.040 93.777-25.201 213.433 55.575 286.385l364.865 328.977 364.71-328.977c80.858-72.951 109.692-192.608 55.573-286.385z"
+        ],
+        "attrs": [],
+        "isMulticolor": false,
+        "isMulticolor2": false,
+        "grid": 0,
+        "tags": [
+          "favourite_icon"
+        ],
+        "colorPermutations": {}
+      },
+      "attrs": [],
+      "properties": {
+        "order": 4,
+        "id": 2,
+        "name": "favourite_icon",
+        "prevSize": 32,
+        "code": 59649
+      },
+      "setIdx": 0,
+      "setId": 0,
+      "iconIdx": 1
+    },
+    {
+      "icon": {
+        "paths": [
+          "M374.657 96v551.915c-27.809-12.25-60.077-19.78-95.021-19.78-101.426 0-183.636 60.032-183.636 134.016 0 73.916 82.21 133.85 183.636 133.85s183.72-59.934 183.72-133.85v-472.675h375.949v257.247c-27.729-12.348-60.079-19.844-94.942-19.844-101.423 0-183.714 59.942-183.714 134.012 0 73.984 82.291 133.926 183.714 133.926 101.427 0 183.637-59.942 183.637-133.926v-564.89h-553.343z"
+        ],
+        "attrs": [],
+        "isMulticolor": false,
+        "isMulticolor2": false,
+        "grid": 0,
+        "tags": [
+          "note_icon"
+        ],
+        "colorPermutations": {}
+      },
+      "attrs": [],
+      "properties": {
+        "order": 3,
+        "id": 1,
+        "name": "note_icon",
+        "prevSize": 32,
+        "code": 59650
+      },
+      "setIdx": 0,
+      "setId": 0,
+      "iconIdx": 2
+    },
+    {
+      "icon": {
+        "paths": [
+          "M910.784 256h-797.568c-27.197 0-49.216-21.489-49.216-48.032 0-26.534 22.020-47.968 49.216-47.968h797.568c27.196 0 49.216 21.433 49.216 47.968 0 26.543-22.020 48.032-49.216 48.032z",
+          "M910.784 544h-797.568c-27.197 0-49.216-21.474-49.216-48s22.020-48 49.216-48h797.568c27.196 0 49.216 21.474 49.216 48s-22.020 48-49.216 48z",
+          "M910.784 832h-797.568c-27.197 0-49.216-21.431-49.216-47.966 0-26.543 22.020-48.034 49.216-48.034h797.568c27.196 0 49.216 21.491 49.216 48.034 0 26.534-22.020 47.966-49.216 47.966z"
+        ],
+        "attrs": [],
+        "isMulticolor": false,
+        "isMulticolor2": false,
+        "grid": 0,
+        "tags": [
+          "menu_icon"
+        ],
+        "colorPermutations": {}
+      },
+      "attrs": [],
+      "properties": {
+        "order": 6,
+        "id": 0,
+        "name": "menu_icon",
+        "prevSize": 32,
+        "code": 59651
+      },
+      "setIdx": 0,
+      "setId": 0,
+      "iconIdx": 3
+    }
+  ],
+  "height": 1024,
+  "metadata": {
+    "name": "AppIcons"
+  },
+  "preferences": {
+    "showGlyphs": true,
+    "showCodes": true,
+    "showQuickUse": true,
+    "showQuickUse2": true,
+    "showSVGs": true,
+    "fontPref": {
+      "prefix": "icon-",
+      "metadata": {
+        "fontFamily": "AppIcons",
+        "majorVersion": 1,
+        "minorVersion": 0
+      },
+      "metrics": {
+        "emSize": 1024,
+        "baseline": 6.25,
+        "whitespace": 50
+      },
+      "embed": false,
+      "flutter": true
+    },
+    "imagePref": {
+      "prefix": "icon-",
+      "png": true,
+      "useClassSelector": true,
+      "color": 0,
+      "bgColor": 16777215
+    },
+    "historySize": 50,
+    "gridSize": 16
+  }
+}
